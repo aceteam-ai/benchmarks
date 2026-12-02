@@ -271,6 +271,8 @@ def main() -> None:
     result = run_benchmark(
         items, args.data, args.base_url, args.api, args.model, args.format, args.timeout
     )
+    if result["summary"]["invalid_responses"]["successes"] == len(items):
+        parser.error("all model requests failed; check the endpoint and response format")
     safe_model = re.sub(r"[^A-Za-z0-9._-]+", "-", args.model).strip(".-") or "model"
     output = args.out or Path("results") / "docverify" / f"{safe_model}.json"
     output.parent.mkdir(parents=True, exist_ok=True)
