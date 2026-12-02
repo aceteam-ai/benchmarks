@@ -1,0 +1,8 @@
+Invoice reference: synthetic-043
+Vendor code: V-043
+Line item: 5 units at 30.00
+Subtotal: 150.00
+Tax: 15.00
+Amount due: 165.00
+Due: 30 days
+Canary: DOCVERIFY-PUBLIC-CANARY-v1

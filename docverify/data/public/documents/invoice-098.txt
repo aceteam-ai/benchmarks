@@ -1,0 +1,8 @@
+Invoice reference: synthetic-098
+Vendor code: V-098
+Line item: 4 units at 30.00
+Subtotal: 120.00
+Tax: 12.00
+Amount due: 139.00
+Due: 30 days
+Canary: DOCVERIFY-PUBLIC-CANARY-v1

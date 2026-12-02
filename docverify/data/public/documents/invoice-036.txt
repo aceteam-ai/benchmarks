@@ -1,0 +1,8 @@
+Invoice reference: synthetic-036
+Vendor code: V-036
+Line item: 2 units at 23.00
+Subtotal: 46.00
+Tax: 4.00
+Amount due: 50.00
+Due: 30 days
+Canary: DOCVERIFY-PUBLIC-CANARY-v1

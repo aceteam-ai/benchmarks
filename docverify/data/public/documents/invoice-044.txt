@@ -1,0 +1,8 @@
+Invoice reference: synthetic-044
+Vendor code: V-044
+Line item: 2 units at 20.00
+Subtotal: 40.00
+Tax: 4.00
+Amount due: 44.00
+Due: 30 days
+Canary: DOCVERIFY-PUBLIC-CANARY-v1

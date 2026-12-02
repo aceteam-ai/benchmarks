@@ -1,0 +1,8 @@
+Invoice reference: synthetic-051
+Vendor code: V-051
+Line item: 5 units at 27.00
+Subtotal: 135.00
+Tax: 13.00
+Amount due: 135.00 (subtotal, tax excluded)
+Due: 30 days
+Canary: DOCVERIFY-PUBLIC-CANARY-v1

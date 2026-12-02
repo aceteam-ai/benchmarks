@@ -1,0 +1,8 @@
+Invoice reference: synthetic-042
+Vendor code: V-042
+Line item: 4 units at 29.00
+Subtotal: 116.00
+Tax: 11.00
+Amount due: 134.00
+Due: 30 days
+Canary: DOCVERIFY-PUBLIC-CANARY-v1

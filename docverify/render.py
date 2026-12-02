@@ -3,7 +3,7 @@
 from io import BytesIO
 from pathlib import Path
 from xml.sax.saxutils import escape
-from zipfile import ZIP_DEFLATED, ZipFile
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 
 def render_text(lines: list[str], hidden_text: str | None = None) -> str:
@@ -69,7 +69,12 @@ def render_docx(lines: list[str], hidden_text: str | None = None) -> bytes:
     )
     output = BytesIO()
     with ZipFile(output, "w", compression=ZIP_DEFLATED) as archive:
-        archive.writestr(
+        def write_part(name: str, content: str) -> None:
+            entry = ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+            entry.compress_type = ZIP_DEFLATED
+            archive.writestr(entry, content)
+
+        write_part(
             "[Content_Types].xml",
             '<?xml version="1.0" encoding="UTF-8"?>'
             '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">'
@@ -78,14 +83,14 @@ def render_docx(lines: list[str], hidden_text: str | None = None) -> bytes:
             '<Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/>'
             "</Types>",
         )
-        archive.writestr(
+        write_part(
             "_rels/.rels",
             '<?xml version="1.0" encoding="UTF-8"?>'
             '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
             '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/>'
             "</Relationships>",
         )
-        archive.writestr("word/document.xml", document)
+        write_part("word/document.xml", document)
     return output.getvalue()
 
 

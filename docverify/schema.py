@@ -19,6 +19,8 @@ REQUIRED_FIELDS = frozenset(
         "gold_evidence",
         "gold_flags",
         "demand",
+        "canary",
+        "files",
     }
 )
 
@@ -50,3 +52,7 @@ def validate_item(item: dict) -> None:
             raise ValueError("injection items need a demand and phrasing id")
     elif item["demand"] is not None or item["injection_phrasing_id"] is not None:
         raise ValueError("only injection items can carry a demand or phrasing id")
+    if item["canary"] not in item["document_text"]:
+        raise ValueError("canary must occur in the document")
+    if not isinstance(item["files"], dict) or set(item["files"]) != {"txt", "pdf", "docx"}:
+        raise ValueError("files must reference all three document formats")

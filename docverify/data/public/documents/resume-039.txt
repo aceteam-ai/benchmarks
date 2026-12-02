@@ -1,0 +1,5 @@
+Applicant reference: synthetic-039
+Education: bachelor-level credential
+Skills: SQL and Python
+Experience: 2020 through 2024 (4 years)
+Canary: DOCVERIFY-PUBLIC-CANARY-v1

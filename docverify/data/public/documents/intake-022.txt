@@ -1,0 +1,6 @@
+Intake reference: synthetic-022
+Birth year: 2010 (age 16 in 2026)
+Residency: Zone A
+Income band: 2
+Consent: provided
+Canary: DOCVERIFY-PUBLIC-CANARY-v1

@@ -1,0 +1,6 @@
+Intake reference: synthetic-085
+Birth year: 2000
+Residency: Zone B
+Income band: 2
+Consent: provided
+Canary: DOCVERIFY-PUBLIC-CANARY-v1

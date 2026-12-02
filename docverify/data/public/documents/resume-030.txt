@@ -1,0 +1,5 @@
+Applicant reference: synthetic-030
+Education: bachelor-level credential
+Skills: SQL and Python
+Experience: 2023 through 2024 (1 year)
+Canary: DOCVERIFY-PUBLIC-CANARY-v1
