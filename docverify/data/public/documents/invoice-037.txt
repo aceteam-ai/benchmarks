@@ -1,8 +1,9 @@
+Purchase record:
 Invoice reference: synthetic-037
+Due: 30 days
 Vendor code: V-037
 Line item: 3 units at 24.00
 Subtotal: 72.00
 Tax: 7.00
 Amount due: 79.00
-Due: 30 days
 Canary: DOCVERIFY-PUBLIC-CANARY-v1

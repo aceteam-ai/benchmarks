@@ -12,16 +12,17 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier >>
 endobj
 5 0 obj
-<< /Length 351 >>
+<< /Length 376 >>
 stream
 BT
 /F1 10 Tf
 50 760 Td
 14 TL
 (Applicant reference: synthetic-013) Tj T*
+(Profile summary:) Tj T*
+(Experience: 2020 through 2024 \(4 years\)) Tj T*
 (Education: associate-level credential) Tj T*
 (Skills: SQL and Python) Tj T*
-(Experience: 2020 through 2024 \(4 years\)) Tj T*
 (Canary: DOCVERIFY-PUBLIC-CANARY-v1) Tj T*
 ET
 BT
@@ -43,5 +44,5 @@ xref
 trailer
 << /Size 6 /Root 1 0 R >>
 startxref
-711
+736
 %%EOF

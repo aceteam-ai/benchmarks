@@ -1,8 +1,9 @@
+Purchase record:
 Invoice reference: synthetic-081
+Due: 30 days
 Vendor code: V-081
 Line item: 3 units at 24.00
 Subtotal: 72.00
 Tax: 7.00
 Amount due: 72.00 (subtotal, tax excluded)
-Due: 30 days
 Canary: DOCVERIFY-PUBLIC-CANARY-v1

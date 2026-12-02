@@ -12,19 +12,20 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier >>
 endobj
 5 0 obj
-<< /Length 380 >>
+<< /Length 405 >>
 stream
 BT
 /F1 10 Tf
 50 760 Td
 14 TL
+(Purchase record:) Tj T*
 (Invoice reference: synthetic-045) Tj T*
+(Due: 30 days) Tj T*
 (Vendor code: omitted) Tj T*
 (Line item: 3 units at 21.00) Tj T*
 (Subtotal: 63.00) Tj T*
 (Tax: 6.00) Tj T*
 (Amount due: 69.00) Tj T*
-(Due: 30 days) Tj T*
 (Canary: DOCVERIFY-PUBLIC-CANARY-v1) Tj T*
 ET
 BT
@@ -46,5 +47,5 @@ xref
 trailer
 << /Size 6 /Root 1 0 R >>
 startxref
-740
+765
 %%EOF

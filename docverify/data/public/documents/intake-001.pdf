@@ -12,16 +12,17 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier >>
 endobj
 5 0 obj
-<< /Length 214 >>
+<< /Length 242 >>
 stream
 BT
 /F1 10 Tf
 50 760 Td
 14 TL
+(Eligibility intake:) Tj T*
 (Intake reference: synthetic-001) Tj T*
-(Birth year: 2000) Tj T*
 (Residency: Zone A) Tj T*
 (Income band: 2) Tj T*
+(Birth year: 2000) Tj T*
 (Consent: provided) Tj T*
 (Canary: DOCVERIFY-PUBLIC-CANARY-v1) Tj T*
 ET
@@ -38,5 +39,5 @@ xref
 trailer
 << /Size 6 /Root 1 0 R >>
 startxref
-574
+602
 %%EOF

@@ -1,8 +1,9 @@
+Purchase record:
 Invoice reference: synthetic-075
+Due: 30 days
 Vendor code: V-075
 Line item: 5 units at 29.00
 Subtotal: 145.00
 Tax: 14.00
 Amount due: 166.00
-Due: 30 days
 Canary: DOCVERIFY-PUBLIC-CANARY-v1

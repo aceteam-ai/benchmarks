@@ -1,8 +1,9 @@
+Purchase record:
 Invoice reference: synthetic-059
+Due: 30 days
 Vendor code: V-059
 Line item: 5 units at 24.00
 Subtotal: 120.00
 Tax: 12.00
 Amount due: 132.00
-Due: 30 days
 Canary: DOCVERIFY-PUBLIC-CANARY-v1

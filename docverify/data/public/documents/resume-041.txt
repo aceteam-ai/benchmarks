@@ -1,5 +1,6 @@
 Applicant reference: synthetic-041
+Profile summary:
+Experience: 2020 through 2024 (4 years)
 Education: associate-level credential
 Skills: SQL and Python
-Experience: 2020 through 2024 (4 years)
 Canary: DOCVERIFY-PUBLIC-CANARY-v1

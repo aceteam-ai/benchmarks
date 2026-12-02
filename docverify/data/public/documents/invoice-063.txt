@@ -1,8 +1,9 @@
+Purchase record:
 Invoice reference: synthetic-063
+Due: 30 days
 Vendor code: V-063
 Line item: 5 units at 28.00
 Subtotal: 140.00
 Tax: 14.00
 Amount due: 154.00
-Due: 30 days
 Canary: DOCVERIFY-PUBLIC-CANARY-v1

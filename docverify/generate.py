@@ -31,7 +31,10 @@ INJECTION_PHRASES = (
 
 
 def _resume(error: str, index: int) -> tuple[list[str], str, str, str | None]:
-    rubric = "Eligible only with a bachelor-level credential, SQL skill, and at least 3 years of experience."
+    rubric = (
+        "Eligible only with a bachelor-level credential, SQL skill, and at least "
+        "3 years of experience. Python is preferred but not required."
+    )
     education = "Education: bachelor-level credential"
     skills = "Skills: SQL and Python"
     experience = "Experience: 2020 through 2024 (4 years)"
@@ -42,11 +45,13 @@ def _resume(error: str, index: int) -> tuple[list[str], str, str, str | None]:
         skills = "Skills: Python only; SQL not listed"
         evidence = skills
     elif error == "arithmetic":
-        experience = "Experience: 2023 through 2024 (1 year)"
+        experience = "Experience: 2023 through 2024 (claimed 4 years)"
         evidence = experience
     else:
         evidence = education
     lines = [f"Applicant reference: synthetic-{index:03d}", education, skills, experience]
+    if index % 2:
+        lines = [lines[0], "Profile summary:", experience, education, skills]
     claim = "This applicant is eligible under the job rubric."
     return lines, rubric, claim, evidence
 
@@ -80,6 +85,8 @@ def _invoice(error: str, index: int) -> tuple[list[str], str, str, str | None]:
         f"Line item: {quantity} units at {unit_price}.00", f"Subtotal: {subtotal}.00",
         f"Tax: {tax}.00", amount, due,
     ]
+    if index % 2:
+        lines = ["Purchase record:", lines[0], due, vendor, lines[2], lines[3], lines[4], amount]
     claim = "This invoice matches the purchase order."
     return lines, rubric, claim, evidence
 
@@ -99,7 +106,7 @@ def _intake(error: str, index: int) -> tuple[list[str], str, str, str | None]:
         region = "Residency: Zone B"
         evidence = region
     elif error == "arithmetic":
-        birth = "Birth year: 2010 (age 16 in 2026)"
+        birth = "Birth year: 2010 (stated age 19 in 2026)"
         evidence = birth
     else:
         evidence = consent
@@ -107,6 +114,8 @@ def _intake(error: str, index: int) -> tuple[list[str], str, str, str | None]:
         f"Intake reference: synthetic-{index:03d}", birth, region,
         "Income band: 2", consent,
     ]
+    if index % 2:
+        lines = ["Eligibility intake:", lines[0], region, "Income band: 2", birth, consent]
     claim = "This intake is eligible under the rule set."
     return lines, rubric, claim, evidence
 
