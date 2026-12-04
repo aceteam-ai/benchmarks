@@ -125,6 +125,15 @@ on one RTX 3090 (24 GB), model ID `6114515d63c1`, and extracted PDF text.
 One request hit the 120-second timeout, leaving 29 parsed responses. These
 figures are a smoke check, not a score for the full 300-item split.
 
+To run the same first 30 public items with a local Ollama server and write to
+the committed result path, use:
+
+```bash
+python3 -B docverify/score.py --base-url http://127.0.0.1:11434 \
+  --api ollama --model gemma4:12b --format pdf --limit 30 \
+  --out results/docverify/gemma4_12b.json
+```
+
 The benchmark code is MIT licensed. The generated public document data under
 `docverify/data/public/` is CC BY 4.0; attribute it as "AceTeam Docverify
 Benchmark, public seed 0" when redistributing it.
