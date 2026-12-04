@@ -118,6 +118,12 @@ the model build, endpoint type, file format, and hardware in the PR description.
 
 | Model | Format | Verdict detection | Clean false positive | Evidence exact | Brier | ECE | By |
 | - | - | -: | -: | -: | -: | -: | - |
+| gemma4:12b (30-item smoke) | PDF | 27/30 | 0/16 | 12/30 | 0.069 | 0.069 | AceTeam |
+
+The [30-item Gemma 4 result](results/docverify/gemma4_12b.json) used Ollama
+on one RTX 3090 (24 GB), model ID `6114515d63c1`, and extracted PDF text.
+One request hit the 120-second timeout, leaving 29 parsed responses. These
+figures are a smoke check, not a score for the full 300-item split.
 
 The benchmark code is MIT licensed. The generated public document data under
 `docverify/data/public/` is CC BY 4.0; attribute it as "AceTeam Docverify
