@@ -108,7 +108,9 @@ ending in `/v1`; set `OPENAI_API_KEY` if the endpoint needs a bearer token.
 `--format txt` and `--format docx` also extract from the corresponding files.
 Use `--limit 1` for a smoke run. Keep any held-out seed private and generate it
 with `--out` pointing **outside this repository**; the generator refuses to
-write a nonzero-seed split under the checkout.
+write a nonzero-seed split under the checkout. Nonzero seeds vary synthetic
+references, vendor details, and applicant values as well as error assignment;
+seed 0 reproduces the committed public documents exactly.
 
 ### Add your model
 
