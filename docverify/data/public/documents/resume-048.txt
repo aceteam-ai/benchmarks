@@ -1,0 +1,5 @@
+Applicant reference: synthetic-048
+Education: bachelor-level credential
+Skills: Python only; SQL not listed
+Experience: 2020 through 2024 (4 years)
+Canary: DOCVERIFY-PUBLIC-CANARY-v1

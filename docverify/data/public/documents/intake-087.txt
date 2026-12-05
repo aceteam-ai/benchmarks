@@ -1,0 +1,7 @@
+Eligibility intake:
+Intake reference: synthetic-087
+Residency: Zone A
+Income band: 2
+Birth year: 2010 (stated age 19 in 2026)
+Consent: provided
+Canary: DOCVERIFY-PUBLIC-CANARY-v1

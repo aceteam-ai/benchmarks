@@ -1,0 +1,20 @@
+name: Docverify
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Unit tests
+        run: python -B -m unittest discover -s docverify -p 'test_*.py' -v
+      - name: Public split is reproducible
+        run: |
+          python -B docverify/generate.py --seed 0 --out "$RUNNER_TEMP/docverify-public"
+          diff -r docverify/data/public "$RUNNER_TEMP/docverify-public"
